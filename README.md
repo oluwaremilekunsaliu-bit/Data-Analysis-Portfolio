@@ -1,2 +1,9 @@
 # Data-Analysis-Portfolio
 Agent Performance Bonus Analysis
+There has been multiple discussions on the several ways to keep on top of the overall well-being of staff and to maintain business success. The company came up with a bonus scheme to reward high-performing agents. They came to the conclusion that rewarding top performers is crucial for sustaining motivation, raising client satisfaction, and promoting business success.
+The main measure of the bonus scheme is to find the top three performing agents from each team to be rewarded based on their consistent success across set criteria, with the goal being to influence agent behavior over time to grow good habits within the business which are directly related to improved performance across the board.
+ 
+That habitual high performance will eventually lead to better client and customer service, increasing the reputation of the business which, in the long term, leads to increased profit. 
+Each team was instructed to collect and analyse their team member’s performance data.
+As a team representative, I was tasked with analysing our team's performance data to identify the three high-performing team members as beneficiaries of the bonus scheme using the team’s performance data over a 3-month period.
+As a team, we discussed how this analysis would be done using Looker to rank agents according to their performance since the data is already structured, with the final decision based on objective, and data-driven insights. We concluded the meeting with a commitment to using the analysis to create a transparent, merit-based process that would not only reward top performers but encourage others to improve and increase their chances of benefiting from these scheme. This analysis would also enhance on-going training and development plans that is being consistently carried out within the team creating a safe and secure work environment for all.
