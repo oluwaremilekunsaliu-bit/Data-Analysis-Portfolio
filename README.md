@@ -70,3 +70,12 @@ To further encourage the need for everyone on our team to create a safe working 
 
 This project has taught me how crucial data-driven decision-making is to our performance review procedures. It guarantees that incentives are distributed according to quantifiable, objective standards, encouraging equity and openness among team members. I have also learnt how important it is to work with data integrity, practice best data ethics, and the importance of creating data visualization that is in accordance with the principles that govern Personal Identifiable Information (PII) which I intend to continue to integrate into my day-day work. I have also been able to refresh my knowledge on our company’s requirements as to the policies & best practices when it comes to data handling and processing. I have done this by going through some of our data policies and taking mandatory training.
 
+<img width="944" height="786" alt="image" src="https://github.com/user-attachments/assets/826ab06d-2536-468b-a469-fab004fb6656" />
+
+<img width="944" height="607" alt="image" src="https://github.com/user-attachments/assets/d0a924d6-d3ed-41e7-ab05-a8244ee92dfd" />
+
+<img width="944" height="578" alt="image" src="https://github.com/user-attachments/assets/ad0df754-6567-4c8e-a20e-a5bbbd680dde" />
+
+<img width="944" height="520" alt="image" src="https://github.com/user-attachments/assets/70856c70-bb4d-4736-bae6-f62fd1d645ed" />
+
+
